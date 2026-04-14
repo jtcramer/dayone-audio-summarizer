@@ -24,7 +24,7 @@ setup(
     install_requires=[
         'gensim==3.8.3',
         'punctuator==0.9.5',
-        'gdown==3.12.0',
+        'gdown==5.2.2',
     ],
     package_data={
         'doas': [punctuator_model_output_path]
